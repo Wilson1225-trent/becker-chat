@@ -1,0 +1,13 @@
+workflows:
+  ios-workflow:
+    name: Becker Chat iOS Workflow
+    instance_type: mac_mini_m1
+    environment:
+      xcode: latest
+    scripts:
+      - name: Verify iOS Project Structure
+        script: |
+          echo "Verifying iOS project directory..."
+          ls -la ios/BeckerChat
+    artifacts:
+      - build/ios/ipa/*.ipa
