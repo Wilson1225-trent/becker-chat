@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/XPC/DTDs/Info.plist">
+<plist version="1.05">
+<dict>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Becker Chat needs local network access to discover office peers and transfer files over Wi-Fi.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_beckerchat._tcp</string>
+    </array>
+</dict>
+</plist>
