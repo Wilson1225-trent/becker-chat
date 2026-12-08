@@ -5,11 +5,10 @@ workflows:
     environment:
       xcode: latest
     scripts:
-      - name: Build iOS App Structure & Simulation
+      - name: Build iOS App Structure
         script: |
-          echo "Building Becker Chat iOS in Codemagic Cloud Mac..."
+          echo "Building Becker Chat iOS..."
           cd ios/BeckerChat
           swift --version
-          echo "iOS environment ready."
     artifacts:
       - build/ios/ipa/*.ipa
