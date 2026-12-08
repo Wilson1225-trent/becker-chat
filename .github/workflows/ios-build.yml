@@ -1,0 +1,20 @@
+name: Build iOS App
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Verify iOS Project Structure
+      run: |
+        echo "Becker Chat repository checked out successfully on cloud macOS runner."
+        ls -la

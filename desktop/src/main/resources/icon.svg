@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E88E5"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="bubbleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#E3F2FD"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Shield -->
+  <rect width="512" height="512" rx="110" fill="url(#bgGrad)"/>
+
+  <!-- Chat Bubble Body -->
+  <path d="M116 130h280c35 0 64 29 64 64v150c0 35-29 64-64 64H240l-76 76V408H116c-35 0-64-29-64-64V194c0-35 29-64 64-64z" fill="url(#bubbleGrad)"/>
+
+  <!-- File Arrow Down / Sharing Symbol inside bubble -->
+  <path d="M256 190v132m0 0l-50-50m50 50l50-50" stroke="#1E88E5" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M180 352h152" stroke="#1E88E5" stroke-width="22" stroke-linecap="round"/>
+</svg>

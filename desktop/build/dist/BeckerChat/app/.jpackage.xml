@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<jpackage-state version="25.0.3" platform="windows">
+  <app-version>1.0</app-version>
+  <main-launcher>BeckerChat</main-launcher>
+  <main-class>com.beckerchat.MainKt</main-class></jpackage-state>
