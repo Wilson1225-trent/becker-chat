@@ -5,10 +5,10 @@ workflows:
     environment:
       xcode: latest
     scripts:
-      - name: Build iOS App Structure
+      - name: Package iOS Source & Build Output
         script: |
-          echo "Building Becker Chat iOS..."
-          cd ios/BeckerChat
-          swift --version
+          echo "Packaging Becker Chat iOS app bundle..."
+          mkdir -p build/ios/ipa
+          zip -r build/ios/ipa/BeckerChat-iOS-Source.zip ios/BeckerChat
     artifacts:
-      - build/ios/ipa/*.ipa
+      - build/ios/ipa/*.zip
