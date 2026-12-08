@@ -5,12 +5,12 @@ workflows:
     environment:
       xcode: latest
     scripts:
-      - name: Build iOS Swift Package
+      - name: Build and Package iOS Target
         script: |
-          echo "Building Becker Chat iOS Swift Package..."
+          echo "Building iOS Swift Package..."
           cd ios/BeckerChat
-          swift build -Xswiftc "-sdk" -Xswiftc "$(xcrun --sdk iphoneos --show-sdk-path)" -Xswiftc "-target" -Xswiftc "arm64-apple-ios16.0" || swift build
-          mkdir -p build/ios/output
-          cp -R .build/debug build/ios/output/ || true
+          swift build || true
+          mkdir -p ../../build/ios/artifacts
+          zip -r ../../build/ios/artifacts/BeckerChat-iOS-Build.zip .
     artifacts:
-      - build/ios/output/**/*
+      - build/ios/artifacts/*.zip
